@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+       <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+        <script type="module" src="details.js"></script>
+</head>
+<body>
+<body>
+    <main class="details-card">
+        <div id="icon-container"></div> <h2 id="name"></h2>
+        <hr>
+        <div class="info-row">
+            <span>טלפון:</span>
+            <p id="phone"></p>
+        </div>
+        <div class="info-row">
+            <span>קטגוריה נוכחית:</span>
+            <p id="category-text"></p>
+        </div>
+        
+        <div class="update-section">
+            <label for="category-select">שינוי קטגוריה:</label>
+            <select id="category-select">
+                <option value="Friends">Friends</option>
+                <option value="Family">Family</option>
+                <option value="Work">Work</option>
+                <option value="General">General</option>
+            </select>
+        </div>
+        
+        <button onclick="window.history.back()" class="back-btn">חזרה לרשימה</button>
+    </main>
+</body>
+</html>

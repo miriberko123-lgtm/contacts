@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אנשי קשר</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+</head>
+<body>
+    <h1>אנשי קשר</h1>
+    <main>
+        <form>
+        <input type="text" id="yourName" placeholder="Enter your name">
+        <input type="tel" id="tel" placeholder="Enter your phone">
+        <label for="category">קטגוריה:</label>
+        <select id="category">
+            <option value="Friends">Friends</option>
+            <option value="Family">Family</option>
+            <option value="Work">Work</option>
+            <option value="General" selected>General</option>
+        </select>
+        <button id="add">ADD</button>
+        </form>
+    </main>
+
+    <article >
+        <label for="allcategory">קטגוריה:</label>
+        <select id="allcategory">
+            <option value="All" selected>All</option>
+            <option value="General">General</option>
+            <option value="Friends">Friends</option>
+            <option value="Family">Family</option>
+            <option value="Work">Work</option>
+        </select>
+        <P id="contacts"></P>
+
+    </article>
+    <footer>
+        <button onclick="window.print()" id="print">הדפס</button>
+        <button onclick="removeCotacts()" id="remove">אני לא צריך את האנשי קשר שלי</button>
+        <button onclick="window.close()" id="close">להתראות!!</button>
+    </footer>
+</body>
+</html>
