@@ -191,3 +191,47 @@ input, select {
     background: #c2185b;
     color: white;
 }
+
+
+footer {
+    margin-top: 50px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+footer button {
+    padding: 12px 25px;
+    border-radius: 50px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Assistant', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* כפתור הדפסה - כחול */
+#print {
+    background-color: #00bcd4;
+    color: white;
+}
+
+/* כפתור מחיקה - אדום/ורוד עדין */
+#remove {
+    background-color: #f06292;
+    color: white;
+}
+
+/* כפתור סגירה - אפור כהה */
+#close {
+    background-color: #455a64;
+    color: white;
+}
+
+footer button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    filter: brightness(1.1);
+}
